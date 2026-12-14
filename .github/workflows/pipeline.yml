@@ -3,7 +3,7 @@ name: pipeline
 on:
   push:
     branches: [main]
-    paths: ["app/**", ".github/workflows/**"]   # se déclenche si le commit modifie app/ ou le workflow
+    paths: ["app/**", ".github/workflows/**"]          # ne se déclenche QUE si le commit modifie app/
 
 permissions:
   contents: write              # autorise le pipeline à pousser un commit (le nouveau tag)
