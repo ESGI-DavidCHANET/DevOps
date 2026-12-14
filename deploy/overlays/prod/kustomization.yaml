@@ -5,8 +5,8 @@ resources:
   - ../../base
 images:
   - name: api
-    newName: api
-    newTag: initial
+    newName: ghcr.io/esgi-davidchanet/devops
+    newTag: "8247c527"
 replicas:
   - name: api
     count: 2
