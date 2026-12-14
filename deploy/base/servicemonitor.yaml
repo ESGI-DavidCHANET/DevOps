@@ -1,0 +1,14 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: api
+  labels:
+    app: api
+spec:
+  selector:
+    matchLabels:
+      app: api          # sélectionne le Service par son label
+  endpoints:
+    - port: http        # nom du port du Service
+      path: /metrics
+      interval: 10s
