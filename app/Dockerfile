@@ -1,5 +1,5 @@
-# Image de base volontairement ancienne : elle sera corrigée plus tard dans le cours.
-FROM python:3.9-slim-buster
+# Image de base sur une Debian maintenue : le scan Trivy passe.
+FROM python:3.12-slim
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
