@@ -6,4 +6,4 @@ resources:
 images:
 - name: api
   newName: ghcr.io/esgi-davidchanet/devops
-  newTag: 8d3adbb0
+  newTag: e205644f
